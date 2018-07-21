@@ -39,7 +39,7 @@ usage: henry command subcommand [subcommand options] [global options]
                         ...%&&@&%%.........@@&@@%,.,..,/#@@@(
                           .*%&&@&*.........%&%%%#...
 
-Available Commands
+Available Commands:
 pulse                                      Runs diagnostic tests to check the overall 
                                            health of your Looker instance
 analyze [projects | models | explores]     Analyses projects, models and explores to help 
@@ -47,7 +47,7 @@ analyze [projects | models | explores]     Analyses projects, models and explore
 vacuum  [models | explores]                Identifies and outputs a list of unused content 
                                            in models and explores
 
-Global Options
+Global Options:
   --host host                              Looker host in the form of hostname.looker.com
   --port port                              The port for API requests (default: 19999)
   --client_id client_id                    API3 client_id
