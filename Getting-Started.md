@@ -40,9 +40,12 @@ usage: henry command subcommand [subcommand options] [global options]
                           .*%&&@&*.........%&%%%#...
 
 Available Commands
-pulse                                      Runs diagnostic tests to check the overall health of your Looker instance
-analyze [projects | models | explores]     Analyses projects, models and explores to help identify model bloat
-vacuum  [models | explores]                Identifies and outputs a list of unused content in models and explores
+pulse                                      Runs diagnostic tests to check the overall 
+                                           health of your Looker instance
+analyze [projects | models | explores]     Analyses projects, models and explores to help 
+                                           identify model bloat
+vacuum  [models | explores]                Identifies and outputs a list of unused content 
+                                           in models and explores
 
 Global Options
   --host host                              Looker host in the form of hostname.looker.com
