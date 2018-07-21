@@ -1,7 +1,7 @@
 # Pulse Command
 The command `henry pulse` runs a number of tests that help determine the overall instance health. A healthy Looker instance should pass all the tests. Below is a list of tests currently implemented.
 
-#### Connection Checks
+### Connection Checks
 Runs specific tests for each connection to make sure the connection is in working order. If any tests fail, the output will show which tests passed or failed for that particular connection. Example:
 ```
 +------------------+------------------------------------------------------------------------------------------------------+
@@ -14,14 +14,14 @@ Runs specific tests for each connection to make sure the connection is in workin
 +------------------+------------------------------------------------------------------------------------------------------+
 ```
 
-#### Query Stats
+### Query Stats
 Checks how many queries were run over the past 30 days and how many of them errored or got killed as well as some statistics around runtimes times. The IDs of queries that took more than 5 times the average query runtime are also outputted.
 
-#### Scheduled Plans
+### Scheduled Plans
 Determines the number of scheduled jobs that ran in the past 30 days, how many were successful, how many ran but did not deliver or failed to run altogether.
 
-#### Legacy Features
+### Legacy Features
 Outputs a list of legacy features that are still in use if any. These are features that have been replaced with improved ones and should be moved away from.
 
-#### Version
+### Version
 Checks if the latest Looker version is being used. Looker supports only up to 3 releases back.
