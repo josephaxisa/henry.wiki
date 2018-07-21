@@ -15,7 +15,7 @@ Runs specific tests for each connection to make sure the connection is in workin
 ```
 
 ### Query Stats
-Checks how many queries were run over the past 30 days and how many of them errored or got killed as well as some statistics around runtimes times. The IDs of queries that took more than 5 times the average query runtime are also outputted.
+Checks how many queries were run over the past 30 days and how many of them errored or got killed as well as some statistics around runtimes times. It also outputs the IDs of queries that take longer than 5 times the average to run.
 
 ### Scheduled Plans
 Determines the number of scheduled jobs that ran in the past 30 days, how many were successful, how many ran but did not deliver or failed to run altogether.
