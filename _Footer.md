@@ -1,0 +1,1 @@
+If you come across anything that is not included here and would like to document it, please file it at https://github.com/josephaxisa/henry/issues.
