@@ -1,5 +1,3 @@
-# Extensions
-
 As LookML models grow, it is often the case that developers start leveraging [extensions](https://docs.looker.com/data-modeling/learning-lookml/extends) to re-use code and maintain a clean model. This page is an attempt at describing how Henry works with various extension uses. 
 
 ### Explores with `extension: required`
