@@ -20,3 +20,5 @@ explore: extension {
 ```
 
 Both explores are shown in the explore menu and have the same exposed fields. However, Henry considers them mutually exclusive. That is, if a field is not used in `extension`, it does not show as unused in `base_explore` if it has been used there. Conversely, if a field is used in `base_explore`, it does not show as used in `extension` unless it has been used there.
+
+The recommendation for unused fields in the `base_explore` is to exclude them using the `fields:` parameter. One must be careful to override this parameter in the extension if the excluded fields are needed there. On the other hand, if a field is not needed in both these explores but might be useful in another context then it is best to concatenate the `fields` list from `base_explore` with that of `extension` using the `EXTENDED*` set. Finally, if it's not useable anywhere else it can be hidden or removed altogether from the view file. 
