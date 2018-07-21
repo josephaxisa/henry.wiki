@@ -84,4 +84,4 @@ The API3 credentials can also be passed through the command line with `--client-
 ## Host and Port
 If a `config.yml` file is being used for the credentials, the host is read from there. Otherwise, this can be passed to Henry in the form of `yourhostname.looker.com` using the `--host` option. 
 
-The Looker API is usually available at port 19999. If this is the case then you do not need to specify a port. Otherwise, you will need to use --port=12345 in your commands to specify the appropriate port.
+The Looker API is usually available at port 19999. If this is the case then you do not need to specify a port. Otherwise, you will need to pass the port using the `--port` option.
