@@ -1,6 +1,6 @@
 LookML models tend to be quite unique across companies since no two database schemas are the same and developers tend find the best way to model this out for their company's use cases.
 
-This section is intended to cover edge cases that can be encountered when using Henry. Current document edge cases are:
+This section is intended to cover edge cases that can be encountered when using Henry. Current documented edge cases are:
    * [Extensions](https://github.com/josephaxisa/henry/wiki/Edge-Cases:-Extensions)
    * [Joins](https://github.com/josephaxisa/henry/wiki/Edge-Cases:-Joins)
 
