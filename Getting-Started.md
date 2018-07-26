@@ -53,7 +53,7 @@ Global Options:
   --client_id client_id                    API3 client_id
   --client_secret client_secret            API3 client_secret
   --path path                              Specify config file path. Defaults to the
-                                                                       user's current working directory.
+                                           user's current working directory.
   --output path                            Save output to file
   --alias alias                            Store auth credentials in config file under specified alias
 
