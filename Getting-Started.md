@@ -55,8 +55,8 @@ Global Options:
   --path path                              Specify config file path. Defaults to the
                                                                        user's current working directory.
   --output path                            Save output to file
+  --alias alias                            Store auth credentials in config file under specified alias
 
-  --store                                  Store auth credentials in config file
   --persist                                Remember the auth access token for subsequent API calls
   --plain                                  Suppress table headers and format lines
   -q, --quiet                              Silence output
