@@ -66,7 +66,7 @@ Run `henry <command> <subcommand> --help` for help with a specific command.
 ```
 
 ### Credentials
-Store login information by creating the file `config.yml` with the api3 credentials in the directory where the script is being run.
+Store login information by creating the file `config.yml` with the API3 credentials in the directory where the script is being run. Otherwise, you can specify the path to the config file using the `--path` option.
 
 ```
 hosts:
@@ -78,6 +78,14 @@ hosts:
 ```
 
 Make sure that the `config.yml` file has restricted permissions by running `chmod 600 config.yml`. The tool will refuse to use the config file if this is not the case and it also ensures that the permissions are correct every time it writes to the file.
+
+If the tool is run without passing a host, for example with:
+
+    $ henry analyze models
+
+then Henry will look for default alias in the config file called `looker`, as if it were run using:
+
+    $ henry analyze models --host=looker
 
 The API3 credentials can also be passed through the command line with `--client-id` and `--client-secret`. The supplied API3 credentials can also be stored in the `config.yml` file using the `--store` flag.
 
